@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/ppa-logo.png" alt="PPA Design Studio Logo" width="180"/>
+<img src="./ppa-logo.png" alt="PPA Design Studio Logo" width="180"/>
 
 # PPA DESIGN STUDIO
 
