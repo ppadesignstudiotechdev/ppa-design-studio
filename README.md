@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/ppa-logo.png" alt="PPA Design Studio Logo" width="180"/>
+
 # PPA DESIGN STUDIO
 
 ### We Design. We Build. We Elevate Brands.
@@ -11,8 +13,6 @@ We help businesses transform ideas into meaningful digital experiences through s
 [🌐 Official Website](https://www.ppadesignstudio.com/) • [📩 Contact Us](mailto:contact@ppadesignstudio.com)
 
 </div>
-
----
 
 ## 🏢 About PPA Design Studio
 
